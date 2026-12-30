@@ -18,7 +18,7 @@ If a team could review just 0.5% of payments, which ones should it see first? I 
 | --- | --- |
 | [Repeated payment study](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments/repeat-review) | I checked 271 orders with repeated amounts. All balanced within one cent. |
 | [Hotel revenue dashboard](https://github.com/pouyanrezania/BookingCancellation) | I used 77,005 bookings to separate the effects of nightly rates and nights stayed on a 23.2% rise in estimated room value. |
-| [Payment reconciliation](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments) | In PostgreSQL, I matched payments to 96,203 orders and flagged 294 differences. I tested that a failed refresh preserved the previous report. |
+| [Payment reconciliation](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments) | I compared payments with item and shipping totals for 96,203 orders. Of 294 differences, 257 were above the expected amount and 37 were below it. |
 | [Weekly sales forecasts](https://github.com/pouyanrezania/Sales_forecast) | Using order values available by Sunday, I reduced mean absolute error by 23.5% versus a four-week average in a 12-week backtest. |
 | [Customer retention](https://github.com/pouyanrezania/CustomerBehaviorAnalysis) | I gave 75,130 buyers a full 90 days to return. Of those, 976 made another purchase on a later date. |
 | [Airport operations](https://github.com/pouyanrezania/Flight_Delay_Prediction) | Across 336,776 scheduled flights, I found that Newark's 5 pm departures accumulated the most delay minutes of any qualifying hour at that airport. |
@@ -27,4 +27,4 @@ If a team could review just 0.5% of payments, which ones should it see first? I 
 
 [What I knew on Sunday](https://github.com/pouyanrezania/Sales_forecast/blob/main/step%20by%20step.md)
 
-[Excel report](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/output/Olist_Priorities.xlsx) · [How I checked one order](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/walkthrough.md) · [PostgreSQL tests](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/payments/verify.py)
+[Excel report](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/output/Olist_Priorities.xlsx) · [How I checked one order](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/walkthrough.md) · [Monthly payment check](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/check_payments.py)
