@@ -12,16 +12,22 @@ How did estimated room value grow 23.2% while the cancellation rate went up? I c
 
 [Explore the project](https://github.com/pouyanrezania/BookingCancellation) · [Read the SQL](https://github.com/pouyanrezania/BookingCancellation/blob/main/revenue.sql) · [View the monthly data](https://github.com/pouyanrezania/BookingCancellation/blob/main/monthly.csv)
 
-## Five more questions I worked on
+## [Repeated payments and fraud review](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments/repeat-review)
+
+Would I flag an order if I saw the same payment amount twice? I checked 271 orders with repeated amounts under the same payment method. Every one balanced within one cent. I would ask for processor references before calling a charge a duplicate.
+
+## More projects
 
 | Project | What I found |
 | --- | --- |
 | [Payment reconciliation](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments) | In PostgreSQL, I matched payments to 96,203 orders and flagged 294 differences. I tested that a failed refresh preserved the previous report. |
-| [Weekly sales forecasts](https://github.com/pouyanrezania/Sales_forecast) | Linear regression reduced mean absolute error by 23% compared with a four-week average over 12 test weeks. |
-| [Customer retention](https://github.com/pouyanrezania/CustomerBehaviorAnalysis) | I used a stable buyer ID to find 2,789 repeat customers among 93,096 buyers. |
-| [Fraud alerts](https://github.com/pouyanrezania/Fraud-Detection-) | On synthetic payments, lowering the cutoff caught six more fraud cases and created nine extra false alarms. |
+| [Weekly sales forecasts](https://github.com/pouyanrezania/Sales_forecast) | Using order values available by Sunday, I reduced mean absolute error by 23.5% versus a four-week average in a 12-week backtest. |
+| [Customer retention](https://github.com/pouyanrezania/CustomerBehaviorAnalysis) | I gave 75,130 buyers a full 90 days to return. Of those, 976 made another purchase on a later date. |
+| [Fraud alerts](https://github.com/pouyanrezania/Fraud-Detection-) | With room to review 285 of 56,962 test payments, the model flagged 64 of 75 fraud cases. I also checked the 221 false alarms. |
 | [Airport operations](https://github.com/pouyanrezania/Flight_Delay_Prediction) | Across 336,776 scheduled flights, I found that Newark's 5 pm departures accumulated the most delay minutes of any qualifying hour at that airport. |
 
 ## Reports and walkthroughs
+
+[How I picked 285 transactions for review](https://github.com/pouyanrezania/Fraud-Detection-/blob/main/step%20by%20step.md) · [What I knew on Sunday](https://github.com/pouyanrezania/Sales_forecast/blob/main/step%20by%20step.md)
 
 [Excel report](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/output/Olist_Priorities.xlsx) · [How I checked one order](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/walkthrough.md) · [PostgreSQL tests](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/payments/verify.py)
