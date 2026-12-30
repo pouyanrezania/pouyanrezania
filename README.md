@@ -1,27 +1,27 @@
-# Hi, I'm Pouyan Rezania
+# Pouyan Rezania
 
-Data analytics & business intelligence  ·  Atlanta, GA  ·  [LinkedIn](https://www.linkedin.com/in/pouyan-rezania-84827744/)
+Data Analytics & Business Intelligence  ·  Atlanta, GA  ·  [LinkedIn](https://www.linkedin.com/in/pouyan-rezania-84827744/)
 
-I'm working toward my M.S. in Artificial Intelligence at Kennesaw State University, with graduation expected in May 2027. I'm looking for data analyst and BI roles where I can use SQL, Python and Excel to answer questions about customers, operations and payments.
+I use SQL, Python and Excel to investigate reporting differences and understand what drives business results. I'm pursuing an M.S. in Artificial Intelligence at Kennesaw State University, expected May 2027. I'm looking for data analyst and BI roles in operations, customer analytics and financial reporting.
 
-## How much did delivery delays matter?
+## [Hotel revenue dashboard](https://github.com/pouyanrezania/BookingCancellation)
 
-In my [analysis of Olist orders](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics), I compared one- and two-star reviews for late and on-time deliveries. Among reviewed orders, 62.4% of late deliveries received a low rating, compared with 9.2% of on-time deliveries. I'd start by checking which routes had the most late orders.
+How did estimated room value grow 23.2% while the cancellation rate went up? I compared 77,005 bookings for the same eight months in two years. Higher average nightly rates explained about 60% of the increase. More nights stayed explained the rest.
 
-[![Olist sales and delivery dashboard](https://raw.githubusercontent.com/pouyanrezania/Olist-End-to-End-Data-Analytics/main/output/preview.png)](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics)
+[![Interactive hotel dashboard showing room value by month and the effects of rates and nights stayed](https://raw.githubusercontent.com/pouyanrezania/BookingCancellation/main/preview.png)](https://github.com/pouyanrezania/BookingCancellation)
 
-[View the SQL](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/sql/analysis.sql)  ·  [Open the Excel file](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/output/Olist_Priorities.xlsx)  ·  [Follow my analysis](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/walkthrough.md)
+[Explore the project](https://github.com/pouyanrezania/BookingCancellation) · [Read the SQL](https://github.com/pouyanrezania/BookingCancellation/blob/main/revenue.sql) · [View the monthly data](https://github.com/pouyanrezania/BookingCancellation/blob/main/monthly.csv)
 
-## Selected projects
+## Five more questions I worked on
 
-| Project | What I learned |
+| Project | What I found |
 | --- | --- |
-| [Payment reconciliation](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments) | I matched payments to 96,203 orders in PostgreSQL. I found 294 differences and tested whether a failed refresh would leave the previous report intact. |
-| [Weekly sales forecasting](https://github.com/pouyanrezania/Sales_forecast) | Over 12 test weeks, linear regression reduced mean absolute error by 23% compared with a four-week average. |
-| [Customer segmentation](https://github.com/pouyanrezania/CustomerBehaviorAnalysis) | The customer ID could change between orders. Using a stable buyer ID in SQL helped me identify 2,789 repeat buyers. |
-| [Fraud alert review](https://github.com/pouyanrezania/Fraud-Detection-) | On synthetic payments, lowering the cutoff caught six more fraud cases and added nine false alarms. |
-| [Atlanta home price index](https://github.com/pouyanrezania/HousePricePrediction) | Repeating the previous month's change beat XGBoost over 36 test months. |
+| [Payment reconciliation](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/tree/main/payments) | In PostgreSQL, I matched payments to 96,203 orders and flagged 294 differences. I tested that a failed refresh preserved the previous report. |
+| [Weekly sales forecasts](https://github.com/pouyanrezania/Sales_forecast) | Linear regression reduced mean absolute error by 23% compared with a four-week average over 12 test weeks. |
+| [Customer retention](https://github.com/pouyanrezania/CustomerBehaviorAnalysis) | I used a stable buyer ID to find 2,789 repeat customers among 93,096 buyers. |
+| [Fraud alerts](https://github.com/pouyanrezania/Fraud-Detection-) | On synthetic payments, lowering the cutoff caught six more fraud cases and created nine extra false alarms. |
+| [Airport operations](https://github.com/pouyanrezania/Flight_Delay_Prediction) | Across 336,776 scheduled flights, I found that Newark's 5 pm departures accumulated the most delay minutes of any qualifying hour at that airport. |
 
-## More of my work
+## Reports and walkthroughs
 
-[Inventory planning](https://github.com/pouyanrezania/Product_Demand_Prediction) · [Flight delays](https://github.com/pouyanrezania/Flight_Delay_Prediction) · [Hotel cancellations](https://github.com/pouyanrezania/BookingCancellation) · [Unusual user activity](https://github.com/pouyanrezania/BehaviorWatch)
+[Excel report](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/output/Olist_Priorities.xlsx) · [How I checked one order](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/walkthrough.md) · [PostgreSQL tests](https://github.com/pouyanrezania/Olist-End-to-End-Data-Analytics/blob/main/payments/verify.py)
